@@ -1584,3 +1584,91 @@ tbody td { padding: 1rem 1.25rem; color: var(--text-body); }
     transition-duration: 0.01ms !important;
   }
 }
+
+
+html, body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+@media (max-width: 768px) {
+  .section__inner > div[style*="grid-template-columns"] {
+    display: block !important;
+  }
+
+  .hero {
+    display: block !important;
+  }
+
+  .about-hero__inner,
+  .contact-layout,
+  .planner-layout {
+    display: block !important;
+  }
+
+
+  .section--white .section__inner > div {
+    display: block !important;
+    width: 100% !important;
+  }
+
+
+  .section--dark .section__inner > div[style*="repeat(4"] {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+
+
+  article[style*="grid-template-columns"] {
+    display: block !important;
+  }
+
+  /* Fix aspirations 3-column */
+  div[style*="repeat(3,1fr)"] {
+    display: block !important;
+  }
+
+  div[style*="repeat(3,1fr)"] > div {
+    margin-bottom: 1rem;
+  }
+
+  .footer__top {
+    display: block !important;
+  }
+
+  .footer__top > div {
+    margin-bottom: 1.5rem;
+  }
+
+  /* Ensure images in project articles show full width */
+  article > div:first-child {
+    min-height: 200px !important;
+    width: 100% !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero__content {
+    padding: 2rem 1.25rem !important;
+  }
+
+  .section {
+    padding: 2.5rem 1rem !important;
+  }
+
+  .contact-form-card,
+  .planner-form-card {
+    padding: 1.5rem 1rem !important;
+  }
+
+  
+  div[style*="grid-template-columns:1fr 1fr"] {
+    display: block !important;
+  }
+
+  div[style*="grid-template-columns:1fr 1fr"] > div,
+  div[style*="grid-template-columns:1fr 1fr"] > article {
+    margin-bottom: 1rem;
+    width: 100% !important;
+  }
+}
