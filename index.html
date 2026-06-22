@@ -1,0 +1,360 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Abdulsamad Yusuf – Software Engineering Student Portfolio at Miva Open University" />
+  <title>Abdulsamad Yusuf | Student Portfolio</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<nav class="nav" role="navigation" aria-label="Main navigation">
+  <div class="nav__inner">
+    <a href="index.html" class="nav__logo">Abdulsamad<span>.</span>dev</a>
+    <ul class="nav__links" role="list">
+      <li><a href="index.html" class="nav__link active">Home</a></li>
+      <li><a href="pages/about.html" class="nav__link">About</a></li>
+      <li><a href="pages/projects.html" class="nav__link">Projects</a></li>
+      <li><a href="pages/planner.html" class="nav__link">Planner</a></li>
+      <li><a href="pages/contact.html" class="nav__link">Contact</a></li>
+    </ul>
+    <a href="pages/contact.html" class="nav__cta">Hire Me</a>
+    <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="nav__mobile" id="mobileNav" role="menu">
+    <a href="index.html" class="nav__link" role="menuitem">Home</a>
+    <a href="pages/about.html" class="nav__link" role="menuitem">About</a>
+    <a href="pages/projects.html" class="nav__link" role="menuitem">Projects</a>
+    <a href="pages/planner.html" class="nav__link" role="menuitem">Planner</a>
+    <a href="pages/contact.html" class="nav__link" role="menuitem">Contact</a>
+    <a href="pages/contact.html" class="nav__cta" role="menuitem">Hire Me</a>
+  </div>
+</nav>
+
+<main class="page">
+
+  <!-- HERO -->
+  <section class="hero" aria-label="Introduction">
+    <div class="hero__content">
+      <p class="hero__eyebrow">Software Engineering Student</p>
+      <h1 class="hero__name">
+        Abdulsamad
+        <em>Yusuf</em>
+      </h1>
+      <p class="hero__title">// Software Engineer in Training</p>
+      <p class="hero__bio">
+        First-year Software Engineering student at the Miva Open University, passionate about building elegant software solutions and turning complex problems into intuitive experiences. Aspiring software engineer with a love for clean code and impactful tech.
+      </p>
+      <div class="hero__actions">
+        <a href="pages/projects.html" class="btn btn--primary">View My Projects</a>
+        <a href="pages/about.html" class="btn btn--outline">Learn About Me</a>
+      </div>
+    </div>
+
+    <div class="hero__visual" aria-hidden="true">
+      <div class="hero__photo-frame">
+        <div class="hero__photo-placeholder">
+          <span class="initials">AY</span>
+          <span class="placeholder-label">Abdulsamad Yusuf</span>
+        </div>
+        <div class="hero__stat-card">
+          <div class="stat-card__icon">🎓</div>
+          <div>
+            <div class="stat-card__value">5.0</div>
+            <div class="stat-card__label">Current GPA</div>
+          </div>
+        </div>
+        <div class="hero__stat-card">
+          <div class="stat-card__icon">💻</div>
+          <div>
+            <div class="stat-card__value">6+</div>
+            <div class="stat-card__label">Projects Built</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section section--dark" aria-label="Technical skills overview">
+    <div class="section__inner">
+      <header class="section__header fade-in">
+        <p class="section__eyebrow">What I Work With</p>
+        <h2 class="section__title">Core Technical Skills</h2>
+        <p class="section__subtitle">A snapshot of the technologies I've been building with throughout my degree.</p>
+      </header>
+      <div class="skills-preview">
+        <div class="skill-chip fade-in fade-in-delay-1">
+          <div class="skill-chip__name">HTML & CSS</div>
+          <div class="skill-chip__level">Advanced</div>
+        </div>
+        <div class="skill-chip fade-in fade-in-delay-1">
+          <div class="skill-chip__name">JavaScript</div>
+          <div class="skill-chip__level">Intermediate</div>
+        </div>
+        <div class="skill-chip fade-in fade-in-delay-2">
+          <div class="skill-chip__name">Python</div>
+          <div class="skill-chip__level">Intermediate</div>
+        </div>
+        <div class="skill-chip fade-in fade-in-delay-2">
+          <div class="skill-chip__name">Java</div>
+          <div class="skill-chip__level">Intermediate</div>
+        </div>
+        <div class="skill-chip fade-in fade-in-delay-3">
+          <div class="skill-chip__name">SQL / MySQL</div>
+          <div class="skill-chip__level">Intermediate</div>
+        </div>
+        <div class="skill-chip fade-in fade-in-delay-3">
+          <div class="skill-chip__name">Git & GitHub</div>
+          <div class="skill-chip__level">Advanced</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT PREVIEW -->
+  <section class="section section--white" aria-label="About preview">
+    <div class="section__inner" style="display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center;">
+      <div class="fade-in">
+        <header class="section__header">
+          <p class="section__eyebrow">A Bit About Me</p>
+          <h2 class="section__title">Driven by curiosity, guided by code</h2>
+        </header>
+        <p style="font-size:0.95rem;color:var(--mid-gray);line-height:1.9;margin-bottom:1.5rem;">
+          I'm Abdulsamad Yusuf, a first-year Software Engineering student at the Miva Open University. I believe technology has the power to transform lives, and I want to be part of building that future. When I'm not writing code, I'm reading about distributed systems, cooking, or writing about growth and personal development.
+        </p>
+        <a href="pages/about.html" class="btn btn--green">Read My Full Story →</a>
+      </div>
+      <div class="fade-in">
+        <h3 style="font-family:var(--font-display);font-size:1.1rem;font-weight:700;color:var(--timber-green);margin-bottom:1rem;">Academic Highlights</h3>
+        <div class="academic-table-wrap">
+          <table>
+            <caption style="display:none;">Recent academic results</caption>
+            <thead>
+              <tr>
+                <th scope="col">Course</th>
+                <th scope="col">Semester</th>
+                <th scope="col">Grade</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Communication Skills in English Language II</td>
+                <td>2026/1</td>
+                <td><span class="grade-badge grade-A">A</span></td>
+              </tr>
+              <tr>
+                <td>Introduction to Web Technologies</td>
+                <td>2026/1</td>
+                <td><span class="grade-badge grade-A">A</span></td>
+              </tr>
+              <tr>
+                <td>Nigerian People and Culture</td>
+                <td>2026/2</td>
+                <td><span class="grade-badge grade-A">A</span></td>
+              </tr>
+              <tr>
+                <td>General Physics II</td>
+                <td>2026/2</td>
+                <td><span class="grade-badge grade-B">A</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="section section--dark" aria-label="Achievements">
+    <div class="section__inner">
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;text-align:center;">
+        <div class="fade-in">
+          <div style="font-family:var(--font-display);font-size:3rem;font-weight:900;color:var(--sandstorm);line-height:1;">
+            <span data-counter="6">0</span>+
+          </div>
+          <div style="font-family:var(--font-mono);font-size:0.7rem;letter-spacing:0.1em;text-transform:uppercase;color:rgba(255,255,255,0.5);margin-top:0.5rem;">Projects Completed</div>
+        </div>
+        <div class="fade-in fade-in-delay-1">
+          <div style="font-family:var(--font-display);font-size:3rem;font-weight:900;color:var(--sandstorm);line-height:1;">
+            <span data-counter="3">0</span>
+          </div>
+          <div style="font-family:var(--font-mono);font-size:0.7rem;letter-spacing:0.1em;text-transform:uppercase;color:rgba(255,255,255,0.5);margin-top:0.5rem;">Years Studying</div>
+        </div>
+        <div class="fade-in fade-in-delay-2">
+          <div style="font-family:var(--font-display);font-size:3rem;font-weight:900;color:var(--sandstorm);line-height:1;">
+            <span data-counter="5">0</span>
+          </div>
+          <div style="font-family:var(--font-mono);font-size:0.7rem;letter-spacing:0.1em;text-transform:uppercase;color:rgba(255,255,255,0.5);margin-top:0.5rem;">Tech Skills</div>
+        </div>
+        <div class="fade-in fade-in-delay-3">
+          <div style="font-family:var(--font-display);font-size:3rem;font-weight:900;color:var(--sandstorm);line-height:1;">5.0</div>
+          <div style="font-family:var(--font-mono);font-size:0.7rem;letter-spacing:0.1em;text-transform:uppercase;color:rgba(255,255,255,0.5);margin-top:0.5rem;">Current GPA</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS PREVIEW -->
+  <section class="section section--light" aria-label="Featured projects">
+    <div class="section__inner">
+      <header class="section__header fade-in" style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:1rem;">
+        <div>
+          <p class="section__eyebrow">Selected Work</p>
+          <h2 class="section__title">Featured Projects</h2>
+        </div>
+        <a href="pages/projects.html" class="btn btn--outline" style="border-color:var(--timber-green);color:var(--timber-green);">See All Projects →</a>
+      </header>
+      <div class="projects-grid">
+        <article class="project-card fade-in fade-in-delay-1">
+          <div class="project-card__image">
+            <div class="project-card__image-placeholder">🛒</div>
+            <span class="project-card__tag">Web App</span>
+          </div>
+          <div class="project-card__body">
+            <h3 class="project-card__title">Campus Marketplace</h3>
+            <p class="project-card__desc">A peer-to-peer marketplace for university students to buy and sell textbooks, electronics, and campus essentials.</p>
+            <div class="project-card__tech">
+              <span class="tech-tag">HTML</span>
+              <span class="tech-tag">CSS</span>
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">Firebase</span>
+            </div>
+            <div class="project-card__links">
+              <a href="pages/projects.html" class="project-link project-link--primary">View Details</a>
+              <a href="#" class="project-link">GitHub ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card fade-in fade-in-delay-2">
+          <div class="project-card__image">
+            <div class="project-card__image-placeholder">📊</div>
+            <span class="project-card__tag">Data App</span>
+          </div>
+          <div class="project-card__body">
+            <h3 class="project-card__title">Student Grade Tracker</h3>
+            <p class="project-card__desc">A Python desktop application to log courses, input grades, calculate GPA automatically, and visualise academic performance.</p>
+            <div class="project-card__tech">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Tkinter</span>
+              <span class="tech-tag">SQLite</span>
+              <span class="tech-tag">Matplotlib</span>
+            </div>
+            <div class="project-card__links">
+              <a href="pages/projects.html" class="project-link project-link--primary">View Details</a>
+              <a href="#" class="project-link">GitHub ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card fade-in fade-in-delay-3">
+          <div class="project-card__image">
+            <div class="project-card__image-placeholder">🤖</div>
+            <span class="project-card__tag">ML Project</span>
+          </div>
+          <div class="project-card__body">
+            <h3 class="project-card__title">Spam Email Classifier</h3>
+            <p class="project-card__desc">A machine learning model trained on 10,000 emails to classify spam with 94% accuracy using Naive Bayes and TF-IDF vectorisation.</p>
+            <div class="project-card__tech">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">scikit-learn</span>
+              <span class="tech-tag">Pandas</span>
+              <span class="tech-tag">NLTK</span>
+            </div>
+            <div class="project-card__links">
+              <a href="pages/projects.html" class="project-link project-link--primary">View Details</a>
+              <a href="#" class="project-link">GitHub ↗</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- MULTIMEDIA -->
+  <section class="section section--white" aria-label="Introduction video">
+    <div class="section__inner">
+      <header class="section__header fade-in" style="text-align:center;margin-bottom:2.5rem;">
+        <p class="section__eyebrow">Get to Know Me</p>
+        <h2 class="section__title" style="max-width:500px;margin:0 auto;">A quick introduction</h2>
+        <p class="section__subtitle" style="margin:0 auto;">Watch a short video overview of my journey, projects, and aspirations.</p>
+      </header>
+      <div class="media-embed fade-in" style="max-width:720px;margin:0 auto;">
+        <video controls aria-label="Student introduction video">
+          <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4" />
+          Your browser does not support the video element.
+        </video>
+      </div>
+      <div style="max-width:720px;margin:1.5rem auto 0;" class="fade-in">
+        <p style="font-size:0.8rem;color:var(--mid-gray);text-align:center;">🎵 My coding focus playlist:</p>
+        <div class="media-embed" style="margin-top:0.5rem;">
+          <audio controls aria-label="Coding playlist audio sample">
+            <source src="https://www.w3schools.com/html/horse.ogg" type="audio/ogg" />
+            <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg" />
+            Your browser does not support the audio element.
+          </audio>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section section--dark" aria-label="Call to action">
+    <div class="section__inner" style="text-align:center;">
+      <h2 class="section__title fade-in" style="color:var(--white);max-width:560px;margin:0 auto 1rem;">
+        Ready to build something <span style="color:var(--sandstorm);">together?</span>
+      </h2>
+      <p class="section__subtitle fade-in" style="margin:0 auto 2rem;text-align:center;">
+        I'm open to internship opportunities, collaborations, and exciting projects.
+      </p>
+      <a href="pages/contact.html" class="btn btn--primary pulse fade-in">Get In Touch →</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer" role="contentinfo">
+  <div class="footer__inner">
+    <div class="footer__top">
+      <div>
+        <div class="footer__brand">Abdulsamad.dev</div>
+        <p class="footer__tagline">Software Engineering student at the Miva Open University, building purposeful products.</p>
+      </div>
+      <div>
+        <p class="footer__col-title">Navigation</p>
+        <nav class="footer__links" aria-label="Footer navigation">
+          <a href="index.html">Home</a>
+          <a href="pages/about.html">About Me</a>
+          <a href="pages/projects.html">Projects</a>
+          <a href="pages/planner.html">Academic Planner</a>
+          <a href="pages/contact.html">Contact</a>
+        </nav>
+      </div>
+      <div>
+        <p class="footer__col-title">Connect</p>
+        <nav class="footer__links" aria-label="Social links">
+          <a href="#">GitHub ↗</a>
+          <a href="#">LinkedIn ↗</a>
+          <a href="#">Twitter / X ↗</a>
+          <a href="#">Dev.to ↗</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2026 Abdulsamad Yusuf. Built with HTML, CSS & JavaScript.</p>
+      <div class="footer__social" aria-label="Social media">
+        <a href="#" class="https://github.com/kaatibyusuf" aria-label="GitHub">⌥</a>
+        <a href="#" class="https://www.linkedin.com/in/kaatib-yusuf/" aria-label="LinkedIn">in</a>
+        <a href="#" class="https://x.com/kaatibyusuf" aria-label="Twitter">✕</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
